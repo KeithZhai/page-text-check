@@ -1,5 +1,5 @@
 {
- "status": "DRAFT: 8 of 10 pages; freezes when 10 qualify",
+ "status": "FROZEN 2026-12-22: 10 pages, 30 facts. No vendor called before this commit.",
  "rule": "Each pattern is a case-insensitive regex that is absent from screen/<id>.raw.txt and present in screen/<id>.rendered.txt (checked by check_facts.py).",
  "pages": [
   {
@@ -73,6 +73,97 @@
     "api\\.cafe\\.redocly\\.com",
     "/oauth2/register"
    ]
+  },
+  {
+   "id": "P22",
+   "url": "https://quay.io/repository/prometheus/prometheus",
+   "facts": [
+    "Cloud Native Computing Foundation project, is a systems and service monitoring system",
+    "Visit prometheus\\.io for the full documentation",
+    "prometheus / prometheus"
+   ]
+  },
+  {
+   "id": "P23",
+   "url": "https://gallery.ecr.aws/nginx/nginx",
+   "facts": [
+    "Official NGINX docker image",
+    "a generic TCP/UDP proxy server",
+    "public\\.ecr\\.aws/nginx/nginx"
+   ]
   }
- ]
+ ],
+ "not_qualified": {
+  "P02": "not JavaScript-only",
+  "P04": "not JavaScript-only (--wait=load)",
+  "P06": "not JavaScript-only",
+  "P08": "not JavaScript-only (--wait=load)",
+  "P09": "raw 403; rendered 37 words, no page content",
+  "P10": "not JavaScript-only (--wait=load)",
+  "P11": "not JavaScript-only",
+  "P13": "not JavaScript-only",
+  "P14": "not JavaScript-only",
+  "P16": "not JavaScript-only",
+  "P19": "not JavaScript-only",
+  "P20": "not JavaScript-only",
+  "P21": "rendered page shows a load error, no stable facts"
+ },
+ "not_screened_needed": {
+  "P24": "not needed: 10 reached at P23",
+  "P25": "not needed; also renders in a shadow DOM that innerText cannot read"
+ },
+ "apis": {
+  "tinyfetch": {
+   "doc": "https://docs.tinyfish.ai/tinyfetch/index.md (read 2026-12-22: 'JavaScript-heavy pages are rendered in a browser when needed')",
+   "variants": {
+    "plain": {
+     "body": {
+      "format": "markdown",
+      "ttl": 0
+     }
+    }
+   },
+   "note": "No separate JavaScript option, so one variant."
+  },
+  "firecrawl": {
+   "doc": "https://docs.firecrawl.dev/api-reference/endpoint/scrape (read 2026-12-22: waitFor runs in addition to the smart wait; maxAge default 2 days)",
+   "variants": {
+    "plain": {
+     "body": {
+      "formats": [
+       "markdown"
+      ],
+      "maxAge": 0
+     }
+    },
+    "js": {
+     "body": {
+      "formats": [
+       "markdown"
+      ],
+      "maxAge": 0,
+      "waitFor": 3000
+     }
+    }
+   }
+  },
+  "jina": {
+   "doc": "https://jina.ai/reader/ (read 2026-12-22: X-Engine browser renders client-side JavaScript; X-No-Cache bypasses cache; keyless 20 requests/minute)",
+   "variants": {
+    "plain": {
+     "headers": {
+      "X-No-Cache": "true"
+     }
+    },
+    "js": {
+     "headers": {
+      "X-No-Cache": "true",
+      "X-Engine": "browser",
+      "X-Timeout": "30"
+     }
+    }
+   }
+  }
+ },
+ "calls_per_run": "10 pages x (TinyFetch 1 + Firecrawl 2 + Jina 2 variants) = 50"
 }

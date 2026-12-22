@@ -11,3 +11,10 @@ Every change made after a step started is listed here with its date and reason.
    - P17 qualifies on facts. Its raw HTML holds the package description, so that description is not used as a fact.
    - P21 to P25 were appended and are screened in order until 10 qualify.
    - No vendor had been called when this change was made.
+3. **2026-12-22, freeze (step 3):** 10 pages: P01, P03, P05, P07, P12, P15, P17, P18, P22, P23. That is 30 facts, all absent from the raw HTML and present after rendering (`python3 check_facts.py`).
+   - P21 was dropped: its rendered page showed a load error.
+   - P24 and P25 were not needed.
+   - API options are in `tasks.json`, each with the doc URL and the date it was read.
+   - TinyFetch documents no separate JavaScript option, so it has one variant. That makes 50 calls per run instead of the planned 60.
+   - Every API is called with caching off (TinyFetch `ttl: 0`, Firecrawl `maxAge: 0`, Jina `X-No-Cache`).
+   - No vendor had been called when this commit was made.
