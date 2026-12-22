@@ -1,0 +1,204 @@
+Scoop
+Apps
+Buckets
+Found 133 applications for 'git'.
+Best match, Official buckets only
+git
+in
+main
+21 days ago|v2.56.1.2
+A free and open source distributed version control system.
+gitforwindows.org
+GPL-2.0-only
+To register file associations, please execute the following command: reg import "$dir\install-associations.reg" To register the context menu entry, please execute the following command: reg import "$dir\install-context.reg" To set Git Credential Manager Core for portable Git, please execute the following command: git config --system credential.helper manager
+>
+>
+git-tfs
+in
+main
+3 years ago|v0.34.0
+A Git/TFS bridge, similar to git-svn.
+git-tfs.com
+Apache-2.0
+>
+>
+git-absorb
+in
+main
+10 months ago|v0.9.0
+git commit --fixup, but automatic
+github.com/tummychow/git-absorb
+BSD-3-Clause
+>
+>
+git-istage
+in
+main
+9 months ago|v0.3.193
+A better git add -p
+github.com/terrajobst/git-istage
+MIT
+>
+>
+git-up
+in
+main
+2 months ago|v2.6.1
+A nicer 'git pull'
+github.com/msiemens/PyGitUp
+MIT
+>
+>
+git-aliases
+in
+extras
+2 months ago|v0.4.1
+A PowerShell module that provides partial Git aliases from Oh My Zsh's git plugin.
+github.com/gluons/powershell-git-aliases
+MIT
+Use the module by running: 'Import-Module git-aliases -DisableNameChecking' Add it to your $PROFILE to make it permanent
+>
+>
+git-crypt
+in
+main
+2 months ago|v0.7.0
+Store encrypted data in git repository
+www.agwa.name/projects/git-crypt
+GPL-3.0-only
+>
+>
+git-lfs
+in
+main
+2 months ago|v3.8.1
+Git extension for versioning large files.
+git-lfs.com
+MIT
+>
+>
+git-town
+in
+main
+9 days ago|v24.3.0
+Git plugin that adds Git commands that make collaborative software development more efficient and safe.
+www.git-town.com
+MIT
+>
+>
+git-annex
+in
+main
+9 hours ago|v10.20261221
+Manage files with git, without comitting them.
+git-annex.branchable.com
+AGPL-3.0-or-later
+>
+>
+git-branchless
+in
+main
+7 months ago|v0.11.1
+A suite of tools that enhances Git in several ways.
+github.com/arxanas/git-branchless
+GPL-2.0
+>
+>
+git-tower
+in
+extras
+13 hours ago|v16.0.593
+An easy to use GUI client for Git with powerful features.
+www.git-tower.com
+Shareware
+>
+>
+posh-git
+in
+extras
+a year ago|v1.1.0
+A PowerShell module which provides Git/PowerShell integration.
+dahlbyk.github.io/posh-git
+MIT
+>
+>
+git-bug
+in
+main
+a month ago|v0.12.0
+Distributed, offline-first bug tracker embedded in git, with bridges
+github.com/git-bug/git-bug
+GPL-3.0-or-later
+>
+>
+git-cola
+in
+extras
+24 days ago|v4.20.1
+A highly-caffeinated, powerful, and intuitive graphical user interface for Git
+git-cola.github.io
+GPL-2.0-or-later
+>
+>
+git-xet
+in
+main
+8 months ago|v0.2.1
+Git LFS custom transfer agent that implements upload and download of files using the Xet protocol.
+huggingface.co/docs/hub/xet/index
+Apache-2.0
+Follow instructions in `git xet install --help` after installation.
+>
+>
+git-pkgs
+in
+main
+a month ago|v0.22.0
+Git subcommand for tracking package dependencies across git history.
+git-pkgs.dev
+MIT
+>
+>
+git-graph
+in
+extras
+5 days ago|v0.9.1
+Command line tool to show clear git graphs arranged for your branching model
+github.com/mlange-42/git-graph
+MIT
+>
+>
+git-knife
+in
+extras
+17 days ago|v0.3.0
+A clean desktop GUI for editing git commit metadata directly — message, author date, committer date, author name/email.
+github.com/TheRealYT/git-knife
+Unknown
+>
+>
+git-machete
+in
+main
+3 months ago|v3.46.1
+Probably the sharpest git repository organizer & rebase/merge workflow automation tool you've ever seen
+github.com/VirtusLab/git-machete
+MIT
+>
+>
+‹
+Previous
+1
+(current)
+2
+3
+4
+5
+…
+More
+7
+›
+Next
+ Scoop created by lukesampson
+ Website created by gpailler - 0.3.0/1db42c0
+ Maintained by the community

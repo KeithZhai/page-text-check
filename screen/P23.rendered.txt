@@ -1,0 +1,24 @@
+ECR Public Gallery
+Search
+nginx/nginx
+ECR Public Gallery
+Search
+nginx/nginx
+nginx/nginx
+NGINX, Inc.
+
+Official NGINX docker image. NGINX is an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server.
+
+6.6B+ pulls
+Updated 2 days ago
+Platforms: linux/amd64, linux/arm64
+Tag selection
+About
+Usage
+Image tag
+public.ecr.aws/nginx/nginx:latest
+Select a tag
+2,847 tags available
+Tag details — latest
+Image pull command
+docker pull public.ecr.aws/nginx/nginx:latest

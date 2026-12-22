@@ -1,0 +1,67 @@
+[
+ {
+  "id": "P21",
+  "kind": "single-page API docs",
+  "url": "https://elements-demo.stoplight.io/",
+  "added": "2026-12-22, after the step 1 retry qualified 8",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 3,
+  "rendered_words": 36,
+  "raw_to_rendered": 0.08,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:20:23Z"
+ },
+ {
+  "id": "P22",
+  "kind": "container repository page",
+  "url": "https://quay.io/repository/prometheus/prometheus",
+  "added": "2026-12-22, after the step 1 retry qualified 8",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 114,
+  "rendered_words": 1124,
+  "raw_to_rendered": 0.1,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:20:35Z"
+ },
+ {
+  "id": "P23",
+  "kind": "container gallery page",
+  "url": "https://gallery.ecr.aws/nginx/nginx",
+  "added": "2026-12-22, after the step 1 retry qualified 8",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 3,
+  "rendered_words": 67,
+  "raw_to_rendered": 0.04,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:20:45Z"
+ },
+ {
+  "id": "P24",
+  "kind": "package search page",
+  "url": "https://scoop.sh/#/apps?q=git",
+  "added": "2026-12-22, after the step 1 retry qualified 8",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 0,
+  "rendered_words": 505,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:20:49Z"
+ },
+ {
+  "id": "P25",
+  "kind": "single-page API docs",
+  "url": "https://rapidocweb.com/examples/petstore-extended.html",
+  "added": "2026-12-22, after the step 1 retry qualified 8",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 0,
+  "rendered_words": 0,
+  "raw_to_rendered": null,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:20:55Z"
+ }
+]
