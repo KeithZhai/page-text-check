@@ -1,13 +1,13 @@
 # Page text check: does a fetch API return the text of a JavaScript-heavy page?
 
-Status: **plan only.** Nothing has been run. Before step 4 (the first vendor call), Keith says yes, because steps 4 to 6 spend calls on Keith's own Firecrawl key (and Jina's, if one exists).
+Status: **plan only.** Nothing has been run against any vendor yet.
 
 ## Why this check
 
 - **The gap it fills.** The freshness check tests search: does the API find a new answer? This one tests fetch: given a URL that only shows its content after JavaScript runs, does the API return that content?
 - **What exists already.** ScrapingBench's scrape track (Oct 2026) covers fetch on mostly static documentation pages. There, TinyFish scored 31/40, below the top tier.
 - **What we would learn.** No public check isolates JavaScript-rendered pages, and that is the case the TinyFetch docs address ("JavaScript-heavy pages are rendered in a browser when needed", docs.tinyfish.ai/tinyfetch/index.md, read Dec 22).
-- **Risk.** TinyFetch may lose. The plan is fixed before the first call, and we publish whatever comes out. If Keith doesn't want to publish a possible loss, stop before step 4.
+- **Commitment.** The plan, pages and facts are fixed and public before the first vendor call, and the result is published whichever way it goes.
 
 ## What is compared
 
@@ -49,14 +49,14 @@ There are no login pages and no paywalls, and we don't fetch our own or a vendor
 
 Every match is checked by hand before publishing, as in the freshness check.
 
-## Steps (all on Keith's Mac)
+## Steps
 
 1. **Screen candidates (no vendor calls).** Run `python3 screen.py candidates.json` (curl plus Playwright). It writes `screen.json`, which records each candidate as qualified or not and why. Needs `pip install playwright && playwright install chromium`.
 2. **Write facts.** For the 10 qualifying pages, write 3 facts each with match patterns into `tasks.json`, copied from the browser render. Check that each pattern doesn't match the raw HTML.
 3. **Freeze.**
    - Read each vendor's docs for its JavaScript option and write the option, with the doc URL and the date read, into `tasks.json`.
-   - Commit `tasks.json`, `screen.json` and the scripts to a new public repo, KeithZhai/page-text-check, before any vendor call.
-4. **Run 1 (needs Keith's yes).** `set -a; . ~/.tinyfish-vendors.env; set +a; python3 run.py data/run1` makes one call per page, API and variant, and saves raw JSON per call. Keys are never written.
+   - Commit `tasks.json`, `screen.json` and the scripts to this repo before any vendor call.
+4. **Run 1.** With `TINYFISH_API_KEY` and `FIRECRAWL_API_KEY` (and optionally `JINA_API_KEY`) in the environment, `python3 run.py data/run1` makes one call per page, API and variant, and saves raw JSON per call. Keys are never written.
 5. **Browser baseline.** `python3 baseline.py data/run1` renders each page with Playwright in the same hour and stores `innerText` for the word-count ratio and a fresh fact check. If a fact disappeared from the live page, that page is flagged and not scored.
 6. **Run 2,** on another day, with the same commands into `data/run2`.
 7. **Score.** `python3 score.py data/run1 data/run2` produces the tables. Then check every match by hand.
@@ -65,7 +65,7 @@ Every match is checked by hand before publishing, as in the freshness check.
    - A dataset with one row per call on Hugging Face (keithzhai/page-text-check).
    - Add one line to the "Other public results" sections only if the result is accurate as stated.
 
-Steps 1 to 3 cost nothing and can start now. Steps 4 to 6 spend 60 calls per run per vendor and need Keith's yes for Firecrawl and Jina.
+Steps 1 to 3 make no vendor calls.
 
 ## Limits to state up front
 
