@@ -2,9 +2,9 @@
 
 A planned, small, reproducible check: when a page only shows its content after JavaScript runs, does a fetch API return that content? It compares TinyFetch, Firecrawl and Jina Reader on 10 such pages, with 3 known facts per page.
 
-**Status: frozen (Dec 22, 2026).** The pages, the 30 facts, the API options and the scripts are fixed in this commit. No vendor has been called yet. The method is in [PLAN.md](PLAN.md). The candidate pages are in [candidates.json](candidates.json), listed in the order they will be screened. Every later change is committed with a date, so the history shows what was fixed before the first call.
+**Status: paused (Dec 22, 2026).** Run 1 is done and its score is in `data/run1/`. Run 2 is on hold until TinyFetch fixes the pages it missed in run 1. The method is in [PLAN.md](PLAN.md). The candidate pages are in [candidates.json](candidates.json), listed in the order they will be screened. Every later change is committed with a date, so the history shows what was fixed before the first call.
 
-**Disclosure:** this is planned and run by people at TinyFish, which makes TinyFetch. The plan, the pages, the facts and the scoring are fixed and public before any vendor call. The result is published whichever way it goes.
+**Disclosure:** this is planned and run by people at TinyFish, which makes TinyFetch. The plan, the pages, the facts and the scoring are fixed and public before any vendor call.
 
 ## Step 1: screen the candidates (no vendor calls)
 
