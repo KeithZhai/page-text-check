@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Step 1: compare each candidate's raw HTML text with its browser-rendered text. No vendor calls.
 
-Usage: python3 screen.py candidates.json [out_dir]   (needs: pip install playwright && playwright install chromium)
+Usage: python3 screen.py candidates.json [out_dir] [--wait=load] [--only=P04,P08]   (needs: pip install playwright && playwright install chromium)
 Writes out_dir/<id>.raw.txt, <id>.rendered.txt and out_dir/screen.json.
 """
 import html, json, os, re, sys, time, urllib.request
@@ -29,8 +29,12 @@ def words(t):
 
 
 def main():
-    cands = json.load(open(sys.argv[1]))["candidates"]
-    out = sys.argv[2] if len(sys.argv) > 2 else "screen"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    opts = dict(a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--") and "=" in a)
+    wait = opts.get("wait", "networkidle")
+    only = set(opts["only"].split(",")) if "only" in opts else None
+    cands = [c for c in json.load(open(args[0]))["candidates"] if only is None or c["id"] in only]
+    out = args[1] if len(args) > 1 else "screen"
     os.makedirs(out, exist_ok=True)
     rows = []
     with sync_playwright() as p:
@@ -40,7 +44,7 @@ def main():
             status, raw = raw_text(c["url"])
             rendered, err = "", None
             try:
-                page.goto(c["url"], wait_until="networkidle", timeout=45000)
+                page.goto(c["url"], wait_until=wait, timeout=45000)
                 page.wait_for_timeout(3000)
                 rendered = page.evaluate("() => (document.querySelector('main') || document.body).innerText")
             except Exception as e:
@@ -48,12 +52,13 @@ def main():
             open(os.path.join(out, c["id"] + ".raw.txt"), "w").write(raw)
             open(os.path.join(out, c["id"] + ".rendered.txt"), "w").write(rendered)
             rw, bw = words(raw), words(rendered)
-            rows.append({**c, "raw_status": status, "raw_words": rw, "rendered_words": bw,
+            rows.append({**c, "wait_until": wait, "raw_status": status, "raw_words": rw, "rendered_words": bw,
                          "raw_to_rendered": round(rw / bw, 2) if bw else None, "render_error": err,
                          "checked_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
             print(f"{c['id']} raw {status} {rw:>6} words | rendered {bw:>6} words {err or ''}")
         browser.close()
-    json.dump(rows, open(os.path.join(out, "screen.json"), "w"), indent=1)
+    name = "screen.json" if only is None and wait == "networkidle" else f"screen-{wait}-{'-'.join(sorted(only or ['all']))}.json"
+    json.dump(rows, open(os.path.join(out, name), "w"), indent=1)
 
 
 main()
