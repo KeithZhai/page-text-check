@@ -106,6 +106,36 @@
    "kind": "app store page",
    "url": "https://flathub.org/apps/org.mozilla.firefox",
    "added": "2026-12-22, after step 1 qualified only 5"
+  },
+  {
+   "id": "P21",
+   "kind": "single-page API docs",
+   "url": "https://elements-demo.stoplight.io/",
+   "added": "2026-12-22, after the step 1 retry qualified 8"
+  },
+  {
+   "id": "P22",
+   "kind": "container repository page",
+   "url": "https://quay.io/repository/prometheus/prometheus",
+   "added": "2026-12-22, after the step 1 retry qualified 8"
+  },
+  {
+   "id": "P23",
+   "kind": "container gallery page",
+   "url": "https://gallery.ecr.aws/nginx/nginx",
+   "added": "2026-12-22, after the step 1 retry qualified 8"
+  },
+  {
+   "id": "P24",
+   "kind": "package search page",
+   "url": "https://scoop.sh/#/apps?q=git",
+   "added": "2026-12-22, after the step 1 retry qualified 8"
+  },
+  {
+   "id": "P25",
+   "kind": "single-page API docs",
+   "url": "https://rapidocweb.com/examples/petstore-extended.html",
+   "added": "2026-12-22, after the step 1 retry qualified 8"
   }
  ]
 }

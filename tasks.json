@@ -1,0 +1,78 @@
+{
+ "status": "DRAFT: 8 of 10 pages; freezes when 10 qualify",
+ "rule": "Each pattern is a case-insensitive regex that is absent from screen/<id>.raw.txt and present in screen/<id>.rendered.txt (checked by check_facts.py).",
+ "pages": [
+  {
+   "id": "P01",
+   "url": "https://crates.io/crates/serde",
+   "facts": [
+    "generic serialization/deserialization framework",
+    "serializing and deserializing Rust data structures efficiently",
+    "Data formats supported by Serde"
+   ]
+  },
+  {
+   "id": "P03",
+   "url": "https://artifacthub.io/packages/helm/bitnami/nginx",
+   "facts": [
+    "can be also used as a reverse proxy, load balancer",
+    "Recommended for high-demanding sites",
+    "registry-1\\.docker\\.io/bitnami/nginx"
+   ]
+  },
+  {
+   "id": "P05",
+   "url": "https://open-vsx.org/extension/redhat/java",
+   "facts": [
+    "Language Support for Java\\(TM\\) by Red Hat",
+    "EPL-2\\.0",
+    "JDT Language Server"
+   ]
+  },
+  {
+   "id": "P07",
+   "url": "https://www.kaggle.com/datasets/uciml/iris",
+   "facts": [
+    "Classify iris plants into three species",
+    "Fisher.s classic 1936 paper",
+    "CC0: Public Domain"
+   ]
+  },
+  {
+   "id": "P12",
+   "url": "https://petstore.swagger.io/",
+   "facts": [
+    "This is a sample server Petstore server",
+    "Finds Pets by status",
+    "Returns pet inventories by status"
+   ]
+  },
+  {
+   "id": "P15",
+   "url": "https://deps.dev/npm/express",
+   "facts": [
+    "Fast, unopinionated, minimalist web framework",
+    "github\\.com/expressjs/express",
+    "expressjs\\.com"
+   ]
+  },
+  {
+   "id": "P17",
+   "url": "https://www.jsdelivr.com/package/npm/express",
+   "facts": [
+    "Node\\.js 18 or higher is required",
+    "Robust routing",
+    "Installation is done using the npm install command"
+   ]
+  },
+  {
+   "id": "P18",
+   "url": "https://redocly.github.io/redoc/",
+   "facts": [
+    "Demo API for cafe operators",
+    "api\\.cafe\\.redocly\\.com",
+    "/oauth2/register"
+   ]
+  }
+ ]
+}
