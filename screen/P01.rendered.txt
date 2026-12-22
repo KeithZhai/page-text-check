@@ -1,0 +1,101 @@
+serde
+v1.0.230
+A generic serialization/deserialization framework
+#
+no_std
+#
+serde
+#
+serialization
+Readme
+Code
+317 Versions
+Dependencies
+Dependents
+Security
+
+Serde is a framework for serializing and deserializing Rust data structures efficiently and generically.
+
+You may be looking for:
+
+An overview of Serde
+Data formats supported by Serde
+Setting up #[derive(Serialize, Deserialize)]
+Examples
+API documentation
+Release notes
+Serde in action
+use serde::{Deserialize, Serialize};
+
+#[derive(Serialize, Deserialize, Debug)]
+struct Point {
+    x: i32,
+    y: i32,
+}
+
+fn main() {
+    let point = Point { x: 1, y: 2 };
+
+    // Convert the Point to a JSON string.
+    let serialized = serde_json::to_string(&point).unwrap();
+
+    // Prints serialized = {"x":1,"y":2}
+    println!("serialized = {}", serialized);
+
+    // Convert the JSON string back to a Point.
+    let deserialized: Point = serde_json::from_str(&serialized).unwrap();
+
+    // Prints deserialized = Point { x: 1, y: 2 }
+    println!("deserialized = {:?}", deserialized);
+}
+
+Getting help
+
+Serde is one of the most widely used Rust libraries so any place that Rustaceans congregate will be able to help you out. For chat, consider trying the #rust-questions or #rust-beginners channels of the unofficial community Discord (invite: https://discord.gg/rust-lang-community), the #rust-usage or #beginners channels of the official Rust Project Discord (invite: https://discord.gg/rust-lang), or the #general stream in Zulip. For asynchronous, consider the [rust] tag on StackOverflow, the /r/rust subreddit which has a pinned weekly easy questions post, or the Rust Discourse forum. It's acceptable to file a support issue in this repo but they tend not to get as many eyes as any of the above and may get closed without a response after some time.
+
+Metadata
+Release date:
+13 days ago
+Minimum Rust version:
+v1.71.0
+License:
+MIT OR Apache-2.0
+12K SLoC
+Size:
+81.2 KiB
+Package URL:
+pkg:cargo/serde@1.0.230
+Install
+
+Run the following Cargo command in your project directory:
+
+cargo add serde
+
+Or add the following line to your Cargo.toml:
+
+serde = "1.0.230"
+Download source code
+Homepage
+serde.rs
+Documentation
+docs.rs/serde/1.0.230
+Repository
+github.com/serde-rs/serde
+Owners
+David Tolnay
+serde-rs/publish
+Categories
+Encoding
+No standard library
+No dynamic allocation
+Try on Rust Playground
+Stats Overview
+ 553,553,867
+Recent downloads
+ 1,984,148,635
+Downloads all time
+ 317
+Versions published
+Downloads over the last 90 days
+Display as 
+Stacked

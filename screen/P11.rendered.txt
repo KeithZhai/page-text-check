@@ -1,0 +1,34 @@
+Subscribe to updates
+We’re fully operational
+We’re not aware of any issues affecting our systems.
+System status
+Sep 2026
+-
+Dec 2026
+APIs
+14 components
+99.92% uptime
+Wed, Sep 23, 2026
+No incidents
+ChatGPT
+15 components
+99.35% uptime
+Wed, Sep 23, 2026
+Elevated Error Rates for ChatGPT across Plus and Pro plans.
+Mobile users unable to see Work Mode and the Model Picker
+Codex
+4 components
+99.94% uptime
+Wed, Sep 23, 2026
+No incidents
+FedRAMP
+1 component
+100% uptime
+Wed, Sep 23, 2026
+No incidents
+Ads Platform
+2 components
+View history
+Powered by
+
+Availability metrics are reported at an aggregate level across all tiers, models and error types. Individual customer availability may vary depending on their subscription tier as well as the specific model and API features in use.

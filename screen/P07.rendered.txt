@@ -1,0 +1,754 @@
+menu
+Skip to
+content
+
+Create
+
+Home
+
+Competitions
+
+Benchmarks
+
+Arenas
+
+Game Arena
+
+Data Hub
+
+More
+
+​
+Login
+Sign Up
+Kaggle uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+Learn more
+OK, Got it.
+UCI Machine Learning and 1 collaborator · Updated 10 years ago
+arrow_drop_up
+5068
+code
+Code
+file_download
+Download
+more_vert
+Iris Species
+Classify iris plants into three species in this classic dataset
+Data Card
+Code (8305)
+Discussion (33)
+Suggestions (0)
+About Dataset
+
+The Iris dataset was used in R.A. Fisher's classic 1936 paper, The Use of Multiple Measurements in Taxonomic Problems, and can also be found on the UCI Machine Learning Repository.
+
+It includes three iris species with 50 samples each as well as some properties about each flower. One flower species is linearly separable from the other two, but the other two are not linearly separable from each other.
+
+The columns in this dataset are:
+
+Id
+SepalLengthCm
+SepalWidthCm
+PetalLengthCm
+PetalWidthCm
+Species
+
+Usability
+info
+
+7.94
+
+License
+
+CC0: Public Domain
+
+Expected update frequency
+
+Not specified
+
+Tags
+Biology
+Iris.csv(5.11 kB)
+get_app
+fullscreen
+Detail
+Compact
+Column
+
+6 of 6 columns
+
+keyboard_arrow_down
+About this file
+
+SQLite database containing the same data as Iris.csv
+
+vpn_key
+Id
+sort
+
+SPL-SPW-PTL-PTW(CM)
+
+grid_3x3
+SepalLengthCm
+sort
+
+Length of the sepal (in cm)
+
+grid_3x3
+SepalWidthCm
+sort
+
+Width of the sepal (in cm)
+
+grid_3x3
+PetalLengthCm
+sort
+
+Length of the petal (in cm)
+
+grid_3x3
+PetalWidthCm
+sort
+
+Width of the petal (in cm)
+
+text_format
+Species
+sort
+
+Species name
+
+Label	Count
+1.00 - 15.90	15
+15.90 - 30.80	15
+30.80 - 45.70	15
+45.70 - 60.60	15
+60.60 - 75.50	15
+75.50 - 90.40	15
+90.40 - 105.30	15
+105.30 - 120.20	15
+120.20 - 135.10	15
+135.10 - 150.00	15
+1
+150
+Label	Count
+4.30 - 4.66	9
+4.66 - 5.02	23
+5.02 - 5.38	14
+5.38 - 5.74	27
+5.74 - 6.10	22
+6.10 - 6.46	20
+6.46 - 6.82	18
+6.82 - 7.18	6
+7.18 - 7.54	5
+7.54 - 7.90	6
+4.3
+7.9
+Label	Count
+2.00 - 2.24	4
+2.24 - 2.48	7
+2.48 - 2.72	22
+2.72 - 2.96	24
+2.96 - 3.20	38
+3.20 - 3.44	31
+3.44 - 3.68	9
+3.68 - 3.92	11
+3.92 - 4.16	2
+4.16 - 4.40	2
+2
+4.4
+Label	Count
+1.00 - 1.59	37
+1.59 - 2.18	13
+2.77 - 3.36	3
+3.36 - 3.95	8
+3.95 - 4.54	26
+4.54 - 5.13	29
+5.13 - 5.72	18
+5.72 - 6.31	11
+6.31 - 6.90	5
+1
+6.9
+Label	Count
+0.10 - 0.34	41
+0.34 - 0.58	8
+0.58 - 0.82	1
+0.82 - 1.06	7
+1.06 - 1.30	8
+1.30 - 1.54	33
+1.54 - 1.78	6
+1.78 - 2.02	23
+2.02 - 2.26	9
+2.26 - 2.50	14
+0.1
+2.5
+
+3
+
+unique values
+1
+5.1
+3.5
+1.4
+0.2
+Iris-setosa
+2
+4.9
+3.0
+1.4
+0.2
+Iris-setosa
+3
+4.7
+3.2
+1.3
+0.2
+Iris-setosa
+4
+4.6
+3.1
+1.5
+0.2
+Iris-setosa
+5
+5.0
+3.6
+1.4
+0.2
+Iris-setosa
+6
+5.4
+3.9
+1.7
+0.4
+Iris-setosa
+7
+4.6
+3.4
+1.4
+0.3
+Iris-setosa
+8
+5.0
+3.4
+1.5
+0.2
+Iris-setosa
+9
+4.4
+2.9
+1.4
+0.2
+Iris-setosa
+10
+4.9
+3.1
+1.5
+0.1
+Iris-setosa
+11
+5.4
+3.7
+1.5
+0.2
+Iris-setosa
+12
+4.8
+3.4
+1.6
+0.2
+Iris-setosa
+13
+4.8
+3.0
+1.4
+0.1
+Iris-setosa
+14
+4.3
+3.0
+1.1
+0.1
+Iris-setosa
+15
+5.8
+4.0
+1.2
+0.2
+Iris-setosa
+16
+5.7
+4.4
+1.5
+0.4
+Iris-setosa
+17
+5.4
+3.9
+1.3
+0.4
+Iris-setosa
+18
+5.1
+3.5
+1.4
+0.3
+Iris-setosa
+19
+5.7
+3.8
+1.7
+0.3
+Iris-setosa
+20
+5.1
+3.8
+1.5
+0.3
+Iris-setosa
+21
+5.4
+3.4
+1.7
+0.2
+Iris-setosa
+22
+5.1
+3.7
+1.5
+0.4
+Iris-setosa
+23
+4.6
+3.6
+1.0
+0.2
+Iris-setosa
+24
+5.1
+3.3
+1.7
+0.5
+Iris-setosa
+25
+4.8
+3.4
+1.9
+0.2
+Iris-setosa
+26
+5.0
+3.0
+1.6
+0.2
+Iris-setosa
+27
+5.0
+3.4
+1.6
+0.4
+Iris-setosa
+28
+5.2
+3.5
+1.5
+0.2
+Iris-setosa
+29
+5.2
+3.4
+1.4
+0.2
+Iris-setosa
+30
+4.7
+3.2
+1.6
+0.2
+Iris-setosa
+31
+4.8
+3.1
+1.6
+0.2
+Iris-setosa
+32
+5.4
+3.4
+1.5
+0.4
+Iris-setosa
+33
+5.2
+4.1
+1.5
+0.1
+Iris-setosa
+34
+5.5
+4.2
+1.4
+0.2
+Iris-setosa
+35
+4.9
+3.1
+1.5
+0.1
+Iris-setosa
+36
+5.0
+3.2
+1.2
+0.2
+Iris-setosa
+37
+5.5
+3.5
+1.3
+0.2
+Iris-setosa
+38
+4.9
+3.1
+1.5
+0.1
+Iris-setosa
+39
+4.4
+3.0
+1.3
+0.2
+Iris-setosa
+40
+5.1
+3.4
+1.5
+0.2
+Iris-setosa
+41
+5.0
+3.5
+1.3
+0.3
+Iris-setosa
+42
+4.5
+2.3
+1.3
+0.3
+Iris-setosa
+43
+4.4
+3.2
+1.3
+0.2
+Iris-setosa
+44
+5.0
+3.5
+1.6
+0.6
+Iris-setosa
+45
+5.1
+3.8
+1.9
+0.4
+Iris-setosa
+46
+4.8
+3.0
+1.4
+0.3
+Iris-setosa
+47
+5.1
+3.8
+1.6
+0.2
+Iris-setosa
+48
+4.6
+3.2
+1.4
+0.2
+Iris-setosa
+49
+5.3
+3.7
+1.5
+0.2
+Iris-setosa
+50
+5.0
+3.3
+1.4
+0.2
+Iris-setosa
+Data Explorer
+
+Version 2 (15.35 kB)
+
+calendar_view_week
+
+Iris.csv
+
+data_table
+
+database.sqlite
+
+Summary
+arrow_right
+folder
+
+2 files
+
+arrow_right
+calendar_view_week
+
+12 columns
+
+lightbulb
+See what others are saying about this dataset
+What have you used this dataset for?
+Learning 388
+Research 77
+Application 38
+LLM Fine-Tuning 20
+How would you describe this dataset?
+Well-documented 81
+Well-maintained 53
+Clean data 105
+Original 37
+High-quality notebooks 26
+Other
+text_snippet
+Metadata
+unfold_more
+Expand All
+Collaborators
+keyboard_arrow_down
+Authors
+keyboard_arrow_down
+Coverage
+keyboard_arrow_down
+DOI Citation
+keyboard_arrow_down
+Provenance
+keyboard_arrow_down
+License
+keyboard_arrow_down
+Expected Update Frequency
+keyboard_arrow_down
+insights
+Activity Overview
+visibility
+Views
+3.34M
+date	Views
+Nov 22, 2026	1,497
+Nov 23, 2026	1,222
+Nov 24, 2026	1,188
+Nov 25, 2026	1,272
+Nov 26, 2026	961
+Nov 27, 2026	725
+Nov 28, 2026	663
+Nov 29, 2026	1,238
+Nov 30, 2026	1,404
+Dec 1, 2026	1,563
+Dec 2, 2026	1,027
+Dec 3, 2026	1,385
+Dec 4, 2026	899
+Dec 5, 2026	645
+Dec 6, 2026	1,402
+Dec 7, 2026	2,216
+Dec 8, 2026	1,268
+Dec 9, 2026	1,402
+Dec 10, 2026	1,264
+Dec 11, 2026	658
+Dec 12, 2026	582
+Dec 13, 2026	932
+Dec 14, 2026	1,475
+Dec 15, 2026	1,518
+Dec 16, 2026	1,253
+Dec 17, 2026	851
+Dec 18, 2026	535
+Dec 19, 2026	479
+trending_up31.5K
+in the last 30 days
+download
+Downloads
+978K
+date	Downloads
+Nov 22, 2026	504
+Nov 23, 2026	384
+Nov 24, 2026	332
+Nov 25, 2026	417
+Nov 26, 2026	337
+Nov 27, 2026	245
+Nov 28, 2026	240
+Nov 29, 2026	384
+Nov 30, 2026	440
+Dec 1, 2026	507
+Dec 2, 2026	280
+Dec 3, 2026	383
+Dec 4, 2026	295
+Dec 5, 2026	233
+Dec 6, 2026	499
+Dec 7, 2026	590
+Dec 8, 2026	393
+Dec 9, 2026	467
+Dec 10, 2026	397
+Dec 11, 2026	243
+Dec 12, 2026	216
+Dec 13, 2026	286
+Dec 14, 2026	570
+Dec 15, 2026	526
+Dec 16, 2026	377
+Dec 17, 2026	265
+Dec 18, 2026	185
+Dec 19, 2026	154
+trending_up10.1K
+in the last 30 days
+downloading
+Engagement
+0.29324
+downloads per view
+forum
+Comments
+91
+posted
+person
+Top Contributors
+Detail View
+keyboard_arrow_up
+Views
+Last month
+11/23
+11/30
+12/07
+12/14
+0
+1000
+2000
+3000
+date	Views
+Nov 22, 2026	1,497
+Nov 23, 2026	1,222
+Nov 24, 2026	1,188
+Nov 25, 2026	1,272
+Nov 26, 2026	961
+Nov 27, 2026	725
+Nov 28, 2026	663
+Nov 29, 2026	1,238
+Nov 30, 2026	1,404
+Dec 1, 2026	1,563
+Dec 2, 2026	1,027
+Dec 3, 2026	1,385
+Dec 4, 2026	899
+Dec 5, 2026	645
+Dec 6, 2026	1,402
+Dec 7, 2026	2,216
+Dec 8, 2026	1,268
+Dec 9, 2026	1,402
+Dec 10, 2026	1,264
+Dec 11, 2026	658
+Dec 12, 2026	582
+Dec 13, 2026	932
+Dec 14, 2026	1,475
+Dec 15, 2026	1,518
+Dec 16, 2026	1,253
+Dec 17, 2026	851
+Dec 18, 2026	535
+Dec 19, 2026	479
+Downloads
+Last month
+11/23
+11/30
+12/07
+12/14
+0
+200
+400
+600
+date	Downloads
+Nov 22, 2026	504
+Nov 23, 2026	384
+Nov 24, 2026	332
+Nov 25, 2026	417
+Nov 26, 2026	337
+Nov 27, 2026	245
+Nov 28, 2026	240
+Nov 29, 2026	384
+Nov 30, 2026	440
+Dec 1, 2026	507
+Dec 2, 2026	280
+Dec 3, 2026	383
+Dec 4, 2026	295
+Dec 5, 2026	233
+Dec 6, 2026	499
+Dec 7, 2026	590
+Dec 8, 2026	393
+Dec 9, 2026	467
+Dec 10, 2026	397
+Dec 11, 2026	243
+Dec 12, 2026	216
+Dec 13, 2026	286
+Dec 14, 2026	570
+Dec 15, 2026	526
+Dec 16, 2026	377
+Dec 17, 2026	265
+Dec 18, 2026	185
+Dec 19, 2026	154
+code
+Related Notebooks
+See all
+Python Data Visualizations
+more_vert
+Updated 9 years ago
+Iris Species
+arrow_drop_up
+19405
+ML from Scratch with IRIS!!
+more_vert
+Updated 9 years ago
+Iris Species
+arrow_drop_up
+3323
+Machine Learning with Iris Dataset
+more_vert
+Updated 9 years ago
+Iris Species
+arrow_drop_up
+2486
+table_chart
+You May Also Like
+Iris dataset
+more_vert
+Asel98
+Usability 5.3 · Updated 4 years ago
+1 File (CSV) · 1 kB · 121 downloads
+arrow_drop_up
+6
+iris.csv
+more_vert
+a.c.
+Usability 4.7 · Updated 2 years ago
+1 File (CSV) · 980 B · 387 downloads
+arrow_drop_up
+3
+Iris (Augmented)
+more_vert
+Mathurin Ache
+Usability 10.0 · Updated 6 years ago
+1 File (CSV) · 47 MB · 363 downloads
+arrow_drop_up
+5
+iris csv
+more_vert
+Omega Joctan
+Usability 6.5 · Updated 3 years ago
+1 File (CSV) · 994 B · 1,257 downloads
+arrow_drop_up
+4

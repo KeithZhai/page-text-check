@@ -1,0 +1,156 @@
+[
+ {
+  "id": "P01",
+  "kind": "crate page",
+  "url": "https://crates.io/crates/serde",
+  "raw_status": 200,
+  "raw_words": 4,
+  "rendered_words": 347,
+  "raw_to_rendered": 0.01,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:12:43Z"
+ },
+ {
+  "id": "P02",
+  "kind": "container image page",
+  "url": "https://hub.docker.com/_/python",
+  "raw_status": 200,
+  "raw_words": 1737,
+  "rendered_words": 1497,
+  "raw_to_rendered": 1.16,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:12:49Z"
+ },
+ {
+  "id": "P03",
+  "kind": "helm chart page",
+  "url": "https://artifacthub.io/packages/helm/bitnami/nginx",
+  "raw_status": 200,
+  "raw_words": 4,
+  "rendered_words": 6120,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:12:53Z"
+ },
+ {
+  "id": "P04",
+  "kind": "editor extension page",
+  "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+  "raw_status": 200,
+  "raw_words": 1110,
+  "rendered_words": 0,
+  "raw_to_rendered": null,
+  "render_error": "TimeoutError('Page.goto: Timeout 45000ms exceeded.\\nCall log:\\n  - navigating to \"https://marketplace.visualstudio.com/items?itemName=ms-python.python\", waiting until \"networkidle\"\\n')",
+  "checked_utc": "2026-12-22T05:13:39Z"
+ },
+ {
+  "id": "P05",
+  "kind": "editor extension page",
+  "url": "https://open-vsx.org/extension/redhat/java",
+  "raw_status": 200,
+  "raw_words": 3,
+  "rendered_words": 4012,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:13:44Z"
+ },
+ {
+  "id": "P06",
+  "kind": "browser extension page",
+  "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+  "raw_status": 200,
+  "raw_words": 1501,
+  "rendered_words": 389,
+  "raw_to_rendered": 3.86,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:13:49Z"
+ },
+ {
+  "id": "P07",
+  "kind": "dataset page",
+  "url": "https://www.kaggle.com/datasets/uciml/iris",
+  "raw_status": 200,
+  "raw_words": 4,
+  "rendered_words": 1501,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:13:54Z"
+ },
+ {
+  "id": "P08",
+  "kind": "app page",
+  "url": "https://huggingface.co/spaces/gradio/hello_world",
+  "raw_status": 200,
+  "raw_words": 62,
+  "rendered_words": 0,
+  "raw_to_rendered": null,
+  "render_error": "TimeoutError('Page.goto: Timeout 45000ms exceeded.\\nCall log:\\n  - navigating to \"https://huggingface.co/spaces/gradio/hello_world\", waiting until \"networkidle\"\\n')",
+  "checked_utc": "2026-12-22T05:14:39Z"
+ },
+ {
+  "id": "P09",
+  "kind": "product page",
+  "url": "https://www.producthunt.com/products/notion",
+  "raw_status": 403,
+  "raw_words": 0,
+  "rendered_words": 0,
+  "raw_to_rendered": null,
+  "render_error": "TimeoutError('Page.goto: Timeout 45000ms exceeded.\\nCall log:\\n  - navigating to \"https://www.producthunt.com/products/notion\", waiting until \"networkidle\"\\n')",
+  "checked_utc": "2026-12-22T05:15:24Z"
+ },
+ {
+  "id": "P10",
+  "kind": "notebook",
+  "url": "https://observablehq.com/@d3/gallery",
+  "raw_status": 200,
+  "raw_words": 124,
+  "rendered_words": 0,
+  "raw_to_rendered": null,
+  "render_error": "TimeoutError('Page.goto: Timeout 45000ms exceeded.\\nCall log:\\n  - navigating to \"https://observablehq.com/@d3/gallery\", waiting until \"networkidle\"\\n')",
+  "checked_utc": "2026-12-22T05:16:10Z"
+ },
+ {
+  "id": "P11",
+  "kind": "status page",
+  "url": "https://status.openai.com",
+  "raw_status": 200,
+  "raw_words": 319,
+  "rendered_words": 129,
+  "raw_to_rendered": 2.47,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:16:16Z"
+ },
+ {
+  "id": "P12",
+  "kind": "single-page API docs",
+  "url": "https://petstore.swagger.io/",
+  "raw_status": 200,
+  "raw_words": 2,
+  "rendered_words": 270,
+  "raw_to_rendered": 0.01,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:16:20Z"
+ },
+ {
+  "id": "P13",
+  "kind": "package page",
+  "url": "https://www.npmjs.com/package/express",
+  "raw_status": 403,
+  "raw_words": 0,
+  "rendered_words": 641,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:16:25Z"
+ },
+ {
+  "id": "P14",
+  "kind": "package page",
+  "url": "https://pub.dev/packages/http",
+  "raw_status": 200,
+  "raw_words": 1655,
+  "rendered_words": 1474,
+  "raw_to_rendered": 1.12,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:16:29Z"
+ }
+]

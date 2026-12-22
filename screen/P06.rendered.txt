@@ -1,0 +1,86 @@
+To add this item to Chrome, please update your browser.
+Learn more
+uBlock Origin Lite
+4.5
+4K ratings
+23M
+users
+This week
+latest update
+Add to Chrome
+Extension
+Privacy & Security
+Share
+Overview
+
+An efficient content blocker. Blocks ads, trackers, miners, and more immediately upon installation.
+
+uBO Lite (uBOL) is an efficient MV3-based content blocker.
+
+The default ruleset corresponds to uBlock Origin's default filterset:
+
+- uBlock Origin's built-in filter lists
+- EasyList
+- EasyPrivacy
+- Peter Lowe’s Ad and tracking server list
+
+You can enable more rulesets by visiting the options page -- click the _Cogs_ icon in the popup panel.
+
+uBOL is entirely declarative, meaning there is no need for a permanent uBOL process for the filtering to occur, and CSS/JS injection-based content filtering is performed reliably by the browser itself rather than by the extension. This means that uBOL itself does not consume CPU/memory resources while content blocking is ongoing -- uBOL's service worker process is required _only_ when you interact with the popup panel or the option pages.
+
+See more
+4.5 out of 5
+4K ratings
+
+Learn more about results and reviews.
+
+See all reviews
+Details
+Version
+2026.1218.1630
+Updated
+December 18, 2026
+Offered by
+Raymond Hill (gorhill)
+Size
+8.98MiB
+Languages
+60 languages
+Developer
+Email
+Non-trader
+This developer has not identified itself as a trader. For consumers in the European Union, please note that consumer rights do not apply to contracts between you and this developer.
+Flag concern
+Privacy
+The developer has disclosed that it will not collect or use your data. To learn more, see the developer’s privacy policy.
+This developer declares that your data is
+Not being sold to third parties, outside of the approved use cases
+Not being used or transferred for purposes that are unrelated to the item's core functionality
+Not being used or transferred to determine creditworthiness or for lending purposes
+Support
+Visit support hub
+Related
+
+SponsorBlock for YouTube - Skip Sponsorships
+
+4.6
+
+Skip sponsorships, subscription begging and more on YouTube videos. Report sponsors on videos you watch to save others' time.
+
+Privacy Badger
+
+4.8
+
+Automatically learns to block hidden trackers. Made by leading digital rights nonprofit EFF to stop companies from spying on you.
+
+uBlock
+
+2.4
+
+A no-nonsense ad blocker
+
+Twitch Adblock
+
+3.1
+
+Deletes Advertisings from Twitch. Enjoy Ads-Free Twitch. Our Blocker is a light-weight and effective Ads Blocking one-stop solution
