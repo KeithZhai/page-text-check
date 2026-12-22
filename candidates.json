@@ -1,0 +1,17 @@
+{"note": "Screen in this order; keep the first 10 that qualify. Frozen Dec 22, 2026 before any vendor call.",
+ "candidates": [
+  {"id": "P01", "kind": "crate page", "url": "https://crates.io/crates/serde"},
+  {"id": "P02", "kind": "container image page", "url": "https://hub.docker.com/_/python"},
+  {"id": "P03", "kind": "helm chart page", "url": "https://artifacthub.io/packages/helm/bitnami/nginx"},
+  {"id": "P04", "kind": "editor extension page", "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.python"},
+  {"id": "P05", "kind": "editor extension page", "url": "https://open-vsx.org/extension/redhat/java"},
+  {"id": "P06", "kind": "browser extension page", "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh"},
+  {"id": "P07", "kind": "dataset page", "url": "https://www.kaggle.com/datasets/uciml/iris"},
+  {"id": "P08", "kind": "app page", "url": "https://huggingface.co/spaces/gradio/hello_world"},
+  {"id": "P09", "kind": "product page", "url": "https://www.producthunt.com/products/notion"},
+  {"id": "P10", "kind": "notebook", "url": "https://observablehq.com/@d3/gallery"},
+  {"id": "P11", "kind": "status page", "url": "https://status.openai.com"},
+  {"id": "P12", "kind": "single-page API docs", "url": "https://petstore.swagger.io/"},
+  {"id": "P13", "kind": "package page", "url": "https://www.npmjs.com/package/express"},
+  {"id": "P14", "kind": "package page", "url": "https://pub.dev/packages/http"}
+ ]}
