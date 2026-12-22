@@ -18,3 +18,6 @@ Every change made after a step started is listed here with its date and reason.
    - TinyFetch documents no separate JavaScript option, so it has one variant. That makes 50 calls per run instead of the planned 60.
    - Every API is called with caching off (TinyFetch `ttl: 0`, Firecrawl `maxAge: 0`, Jina `X-No-Cache`).
    - No vendor had been called when this commit was made.
+4. **2026-12-22, before run 1:** Firecrawl runs on its keyless tier (no account). `run.py` sends no Authorization header when `FIRECRAWL_API_KEY` is unset, and paces keyless Firecrawl calls 6 s apart, because its keyless limits are not published.
+   - One unscored probe call (`/v2/scrape`, P01 crates.io/serde, HTTP 200) was made at about 05:28 UTC to confirm the keyless tier works. It is not part of any run.
+   - A keyless rate-limit refusal (HTTP 429) is recorded as a failure, as planned. It is listed separately in the write-up so it is not read as a page failure.

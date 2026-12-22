@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Step 4: one call per page, API and variant from tasks.json. Saves raw JSON per call; keys are never written.
 
-Keys from env: TINYFISH_API_KEY, FIRECRAWL_API_KEY, JINA_API_KEY (optional; keyless if absent). An API without a required key is skipped.
+Keys from env: TINYFISH_API_KEY (required), FIRECRAWL_API_KEY and JINA_API_KEY (optional; keyless tier if absent). An API without a required key is skipped.
 Usage: python3 run.py data/run1
 """
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -42,8 +42,9 @@ def run_one(api, variant, opts, url):
         key = os.environ["TINYFISH_API_KEY"]
         return call("POST", "https://api.fetch.tinyfish.ai", {"X-API-Key": key, "X-TF-Client-Name": UA}, {"urls": [url], **opts["body"]})
     if api == "firecrawl":
-        key = os.environ["FIRECRAWL_API_KEY"]
-        return call("POST", "https://api.firecrawl.dev/v2/scrape", {"Authorization": "Bearer " + key}, {"url": url, **opts["body"]})
+        key = os.environ.get("FIRECRAWL_API_KEY")
+        auth = {"Authorization": "Bearer " + key} if key else {}  # keyless tier when no key
+        return call("POST", "https://api.firecrawl.dev/v2/scrape", auth, {"url": url, **opts["body"]})
     key = os.environ.get("JINA_API_KEY")
     h = {"Accept": "application/json", **opts["headers"], **({"Authorization": "Bearer " + key} if key else {})}
     return call("GET", "https://r.jina.ai/" + url, h)
@@ -52,7 +53,7 @@ def run_one(api, variant, opts, url):
 def main():
     out = sys.argv[1]
     os.makedirs(os.path.join(out, "raw"), exist_ok=True)
-    need = {"tinyfetch": "TINYFISH_API_KEY", "firecrawl": "FIRECRAWL_API_KEY"}
+    need = {"tinyfetch": "TINYFISH_API_KEY"}
     apis = [a for a in T["apis"] if a not in need or os.environ.get(need[a])]
     for p in T["pages"]:
         for api in apis:
@@ -64,6 +65,8 @@ def main():
                 print(p["id"], api, variant, status, ms, len(rec["text"].split()), "words")
                 if api == "jina" and not os.environ.get("JINA_API_KEY"):
                     time.sleep(3.5)  # keyless Reader allows 20 requests per minute
+                if api == "firecrawl" and not os.environ.get("FIRECRAWL_API_KEY"):
+                    time.sleep(6)  # keyless limits are unpublished; pace conservatively
 
 
 main()
