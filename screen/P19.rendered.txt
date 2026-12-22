@@ -1,0 +1,232 @@
+ 
+NEW: Evaluate your agents. Run open-weight models.
+Explore AI models
+EN
+Downloads
+Contact Us
+Grafana Cloud
+Solutions
+Pricing
+Open Source
+Learn
+Docs
+Company
+AI/Search
+Sign in
+Sign up
+
+All dashboards
+
+Node Exporter Full
+
+Nearly all default values exported by Prometheus node exporter graphed.
+
+Only requires the default job_name: node, add as many targets as you need in '/etc/prometheus/prometheus.yml'.
+
+  - job_name: node
+    static_configs:
+      - targets: ['localhost:9100']
+
+
+Recommended for prometheus-node-exporter the arguments '--collector.systemd --collector.processes' because the graph uses some of their metrics.
+
+Since revision 16, for prometheus-node-exporter v0.18 or newer. Since revision 12, for prometheus-node-exporter v0.16 or newer.
+
+Available on github: https://github.com/rfmoz/grafana-dashboards.git
+
+Revisions
+Revision	Description	Created
+46		2026-10-31T14:42:37	Download
+45		2026-04-11T08:15:40	Download
+44		2026-04-08T16:09:54	Download
+43		2026-03-31T18:23:14	Download
+42		2025-09-27T17:15:03	Download
+41		2025-06-12T20:06:17	Download
+40		2025-04-27T17:06:41	Download
+39		2025-04-12T14:33:59	Download
+38		2025-04-11T17:24:52	Download
+37		2024-05-22T16:07:35	Download
+36		2024-03-06T06:33:51	Download
+35		2024-03-04T19:47:40	Download
+34		2024-03-01T20:17:11	Download
+33		2023-10-28T14:50:18	Download
+32		2023-09-01T12:04:55	Download
+31		2023-03-30T13:35:21	Download
+30		2023-02-03T09:10:03	Download
+29		2022-11-08T20:05:45	Download
+28		2022-10-21T11:20:59	Download
+27		2022-04-29T09:30:12	Download
+26		2022-02-08T19:51:42	Download
+25		2022-01-10T08:41:23	Download
+24		2021-12-17T08:00:39	Download
+23		2021-05-08T22:30:46	Download
+22		2021-01-27T19:15:57	Download
+21		2020-07-27T08:25:00	Download
+20		2020-06-24T07:15:25	Download
+19		2020-05-22T17:41:04	Download
+18		2020-04-25T13:25:54	Download
+17		2020-04-25T13:24:45	Download
+16		2020-01-18T18:38:22	Download
+15		2019-10-22T09:06:11	Download
+14		2019-06-14T08:35:29	Download
+13		2019-01-21T15:16:30	Download
+12		2018-05-25T10:32:35	Download
+11		2018-03-21T09:12:55	Download
+10		2018-03-21T09:10:59	Download
+9		2017-12-21T08:13:36	Download
+8		2017-11-29T22:00:39	Download
+7		2017-08-02T12:33:28	Download
+6		2017-07-31T16:36:24	Download
+5		2017-07-27T15:27:27	Download
+4		2017-06-14T08:45:19	Download
+3		2017-05-12T10:56:51	Download
+2		2017-04-17T13:09:10	Download
+1		2017-04-04T10:21:52	Download
+
+Linux Server
+
+Grafana Labs solution
+
+Monitor Linux with Grafana. Easily monitor your Linux deployment with Grafana Cloud's out-of-the-box monitoring solution.
+
+Learn more
+Get this dashboard
+1
+
+Sign up for Grafana Cloud
+
+Create free account
+
+2
+
+Import the dashboard template
+
+Copy ID to clipboard
+
+or
+
+Download JSON
+
+ID
+
+1860
+
+Datasource
+
+Prometheus
+
+Dependencies
+
+Bar gauge 5.0.0
+
+Gauge 5.0.0
+
+Grafana 11.6.1
+
+Stat 5.0.0
+
+Time series 5.0.0
+
+Published by
+
+rfmoz
+
+Last update
+
+2026-10-31T14:42:37
+
+Resources
+Docs: Importing dashboards
+Webinar: Getting started with Grafana dashboard design
+Webinar: Building advanced Grafana dashboards
+Still have questions?
+
+Ask your questions. Let AI do the heavy lifting.
+
+Get every update
+
+Subscribe to our newsletter
+
+Subscribe
+
+By submitting, you agree to our Privacy policy
+
+Grafana Cloud
+Overview
+Pricing
+What's in the free tier?
+AI Assistant
+Agent Observability
+Application Observability
+Kubernetes Monitoring
+Dashboards & Visualization
+Database Observability
+Frontend Observability
+Synthetic Monitoring
+Performance & Load Testing
+Incident Response & Management
+AI Investigations
+What’s New
+Grafana Cloud Status
+Solutions
+AI Observability
+Full-Stack Observability
+Infrastructure & Cloud Observability
+Cloud Provider Observability
+Digital Experience Monitoring
+Scaled Prometheus
+Cost Management & Optimization
+Site Reliability
+Log Management
+Migrate to OpenTelemetry
+Integrations
+All Integrations
+All Plugins
+AWS
+Google Cloud
+Microsoft Azure
+Kubernetes
+Datadog
+New Relic
+Open Source
+Our Projects
+GitHub
+Downloads
+Dashboard Templates
+Learn
+Documentation
+Blog
+Community
+Events
+Observability Survey & Reports
+Company
+About Grafana Labs
+Careers
+Contact Us
+Getting Help
+Newsroom
+Partnerships
+Services
+Success Stories
+Hey AI
+Compare
+Arize vs. Grafana Cloud
+Datadog vs. Grafana Cloud
+Dynatrace vs. Grafana Cloud
+Elasticsearch vs. Grafana Cloud
+Langfuse vs. Grafana Cloud
+LangSmith vs. Grafana Cloud
+New Relic vs. Grafana Cloud
+PagerDuty vs. Grafana Cloud
+Splunk vs. Grafana Cloud
+
+Donut take our word for it. Try Grafana Cloud today.
+
+Grafana Cloud Status
+Legal & Security
+Terms of Service
+Privacy Policy
+Trademark Policy
+Your cookie preferences
+
+Copyright 2026 © Grafana Labs

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "P15",
+  "kind": "package graph page",
+  "url": "https://deps.dev/npm/express",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 3,
+  "rendered_words": 288,
+  "raw_to_rendered": 0.01,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:02Z"
+ },
+ {
+  "id": "P16",
+  "kind": "package size page",
+  "url": "https://bundlephobia.com/package/express",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 142,
+  "rendered_words": 166,
+  "raw_to_rendered": 0.86,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:36Z"
+ },
+ {
+  "id": "P17",
+  "kind": "CDN package page",
+  "url": "https://www.jsdelivr.com/package/npm/express",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 170,
+  "rendered_words": 735,
+  "raw_to_rendered": 0.23,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:42Z"
+ },
+ {
+  "id": "P18",
+  "kind": "single-page API docs",
+  "url": "https://redocly.github.io/redoc/",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 3,
+  "rendered_words": 73,
+  "raw_to_rendered": 0.04,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:46Z"
+ },
+ {
+  "id": "P19",
+  "kind": "dashboard listing",
+  "url": "https://grafana.com/grafana/dashboards/1860-node-exporter-full/",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 419,
+  "rendered_words": 540,
+  "raw_to_rendered": 0.78,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:52Z"
+ },
+ {
+  "id": "P20",
+  "kind": "app store page",
+  "url": "https://flathub.org/apps/org.mozilla.firefox",
+  "added": "2026-12-22, after step 1 qualified only 5",
+  "wait_until": "networkidle",
+  "raw_status": 200,
+  "raw_words": 230,
+  "rendered_words": 154,
+  "raw_to_rendered": 1.49,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:18:58Z"
+ }
+]

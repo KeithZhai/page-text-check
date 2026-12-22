@@ -1,0 +1,186 @@
+npm
+arrow_drop_down
+search
+
+npm package
+
+express
+check_circle
+
+5.3.0
+
+arrow_drop_down
+error
+Error
+We encountered an error when processing the source data.
+OverviewRequirementsDependenciesDependentsCompareVersions
+Security Advisories
+No advisories detected.
+Licenses
+3
+
+Learn more about license information.
+
+LICENSES
+MIT
+DEPENDENCY LICENSES
+MIT
+62
+ISC
+4
+BSD-3-Clause
+1
+Requirements
+
+Learn more about requirements.
+
+Regular
+28
+Development
+16
+Optional
+0
+Peer
+0
+Bundle
+0
+BUNDLED DEPENDENCIES
+Regular
+0
+Development
+0
+Optional
+0
+Peer
+0
+Bundle
+0
+
+View requirements
+
+Dependencies
+67
+Direct
+28
+Indirect
+39
+
+View all dependencies
+
+Dependents
+133449
+Direct
+22650
+Indirect
+112073
+
+View dependents
+
+Package metadata as of October 9, 2026.
+
+Published
+
+October 9, 2026
+
+Description
+
+Fast, unopinionated, minimalist web framework
+
+Downloads
+help_outline
+LAST 30 DAYS
+877.63M
+
+Fetched December 8, 2026.
+
+Links
+ORIGIN
+https://registry.npmjs.org/express/5.3.0
+https://www.npmjs.com/package/express/v/5.3.0
+HOMEPAGE
+https://expressjs.com/
+REPO
+https://github.com/expressjs/express
+ISSUES
+https://github.com/expressjs/express/issues
+ATTESTATIONS
+https://registry.npmjs.org/-/npm/v1/attestations/express@5.3.0
+Projects
+expressjs/express
+
+GitHub
+
+Fast, unopinionated, minimalist web framework for node.
+
+call_split
+ 26k forks
+star
+ 70k stars
+OpenSSF scorecard
+
+The Open Source Security Foundation is a cross-industry collaboration to improve the security of open source software (OSS). The Scorecard provides security health metrics for open source projects.
+
+View information about checks and how to fix failures.
+
+SCORE
+8.5/10
+Scorecard as of August 24, 2026.
+arrow_right
+Maintained
+10/10
+arrow_right
+Code-Review
+10/10
+arrow_right
+Dangerous-Workflow
+10/10
+arrow_right
+Binary-Artifacts
+10/10
+arrow_right
+Pinned-Dependencies
+6/10
+arrow_right
+CII-Best-Practices
+0/10
+arrow_right
+Token-Permissions
+10/10
+arrow_right
+License
+10/10
+arrow_right
+Fuzzing
+0/10
+arrow_right
+Security-Policy
+10/10
+arrow_right
+SAST
+10/10
+
+Project metadata as of December 10, 2026.
+
+Documentation
+About
+FAQ
+Glossary
+API
+BigQuery dataset
+GitHub
+Contact
+Blog
+Contact us
+Report a security vulnerability
+Legal
+Privacy
+Terms
+
+The Open Source Insights mascot “Ol’ Cap’n Napkins” was created by Renee French. Copyright © 2021 Google LLC.
+
+A project by
+
+This site uses cookies from Google to deliver its services and to analyze traffic.
+
+Learn more
+OK

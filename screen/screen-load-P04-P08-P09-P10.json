@@ -1,0 +1,50 @@
+[
+ {
+  "id": "P04",
+  "kind": "editor extension page",
+  "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+  "wait_until": "load",
+  "raw_status": 200,
+  "raw_words": 1110,
+  "rendered_words": 1128,
+  "raw_to_rendered": 0.98,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:17:47Z"
+ },
+ {
+  "id": "P08",
+  "kind": "app page",
+  "url": "https://huggingface.co/spaces/gradio/hello_world",
+  "wait_until": "load",
+  "raw_status": 200,
+  "raw_words": 62,
+  "rendered_words": 22,
+  "raw_to_rendered": 2.82,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:17:50Z"
+ },
+ {
+  "id": "P09",
+  "kind": "product page",
+  "url": "https://www.producthunt.com/products/notion",
+  "wait_until": "load",
+  "raw_status": 403,
+  "raw_words": 0,
+  "rendered_words": 37,
+  "raw_to_rendered": 0.0,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:17:54Z"
+ },
+ {
+  "id": "P10",
+  "kind": "notebook",
+  "url": "https://observablehq.com/@d3/gallery",
+  "wait_until": "load",
+  "raw_status": 200,
+  "raw_words": 124,
+  "rendered_words": 139,
+  "raw_to_rendered": 0.89,
+  "render_error": null,
+  "checked_utc": "2026-12-22T05:17:57Z"
+ }
+]

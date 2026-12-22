@@ -1,0 +1,86 @@
+BUNDLEPHOBIA
+BADGES
+SPONSOR
+BLOG
+TRENDS
+SCAN PACKAGE.JSON
+MCP
+express
+@
+5.3.0
+Fast, unopinionated, minimalist web framework
+28 dependencies
+BUNDLE SIZE
+567.6
+kB
+MINIFIED
+233.6
+kB
+MINIFIED + GZIPPED
+DOWNLOAD TIME
+4.67
+s
+SLOW 3G
+i
+267
+ms
+EMERGING 4G
+i
+4.19.2
+4.20.0
+4.21.0
+4.21.1
+4.21.2
+4.22.0
+4.22.1
+4.22.2
+4.22.3
+5.0.0
+5.0.1
+5.1.0
+5.2.0
+5.2.1
+5.3.0
+MIN
+GZIP
+Composition
+iconv-lite
+49.1%
+mime-db
+27.0%
+qs
+3.1%
+ipaddr.js
+1.7%
+router
+1.6%
+…
+…
+send
+1.6%
+…
+…
+…
+…
+…
+…
+…
+…
+(others)
+6.7%
+
+Note: These sizes represent the contribution made by dependencies (direct or transitive) to express's size. These may be different from the dependencies' standalone sizes.
+
+Exports Analysis
+
+Exports analysis is available only for packages that export ES Modules and are side-effect free.
+This package does not export ES6 modules.
+
+Working code. Free credits. Build AI.
+Join the Nebius AI Builder Program for $400+ in credits and discounts.
+Join for free
+Share Carbon Ad Icon
+Copy Link
+Send via email
+Refresh Carbon Ad
+ads via Carbon
